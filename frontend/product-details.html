@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | FurniCraft Luxury Living</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <aside class="announcement-bar">
+    <span>Free White-Glove Delivery on orders over $500 &bull; Use code <strong>FURNI10</strong> for 10% off</span>
+  </aside>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon"><i class="fa-solid fa-couch"></i></div>
+        <span>Furni<span class="accent">Craft</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Collections</a>
+        <a href="about.html">Our Craft</a>
+        <a href="contact.html">Concierge</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="products.html" class="nav-action-btn" title="Search Catalog">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+        <a href="products.html" class="nav-action-btn" title="Saved Wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge-count wishlist-count-badge" style="display: none;">0</span>
+        </a>
+        <a href="cart.html" class="nav-action-btn" title="View Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge-count cart-count-badge" style="display: none;">0</span>
+        </a>
+        <a href="login.html" id="user-auth-btn" class="user-profile-btn" title="Sign In">
+          <i class="fa-regular fa-user"></i>
+          <span>Account</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumbs Navigation -->
+    <div style="background-color: var(--color-surface); border-bottom: 1px solid var(--color-border); padding: 1rem 0;">
+      <div class="container">
+        <div class="breadcrumbs" style="justify-content: flex-start; margin-top: 0;">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right"></i>
+          <a href="products.html">Collections</a>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span id="breadcrumb-category" style="text-transform: capitalize;">Furniture</span>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span id="breadcrumb-title" style="color: var(--color-primary); font-weight: 600;">Details</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Details Content -->
+    <section class="product-details-wrapper">
+      <div class="container" id="product-detail-content">
+        <!-- Rendered dynamically by products.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="logo-icon"><i class="fa-solid fa-couch"></i></div>
+            <span>Furni<span class="accent">Craft</span></span>
+          </a>
+          <p class="footer-desc">
+            Redefining modern residential spaces through sustainable forestry, ergonomic craftsmanship, and Scandinavian aesthetics.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="products.html">All Furniture</a></li>
+            <li><a href="products.html?category=sofa">Sofas & Sectionals</a></li>
+            <li><a href="products.html?category=chair">Accent Chairs</a></li>
+            <li><a href="products.html?category=table">Dining Tables</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="about.html">Our Philosophy</a></li>
+            <li><a href="contact.html">Design Concierge</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Concierge</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>450 Design Avenue, Suite 800, New York, NY 10012</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>concierge@furnicraft.com</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FurniCraft Studio Inc. All rights reserved.</p>
+        <div class="payment-badges">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-amex"></i>
+          <i class="fa-brands fa-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

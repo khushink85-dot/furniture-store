@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furniture Collections | FurniCraft Luxury Living</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <aside class="announcement-bar">
+    <span>Free White-Glove Delivery on orders over $500 &bull; Use code <strong>FURNI10</strong> for 10% off</span>
+  </aside>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon"><i class="fa-solid fa-couch"></i></div>
+        <span>Furni<span class="accent">Craft</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Collections</a>
+        <a href="about.html">Our Craft</a>
+        <a href="contact.html">Concierge</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="products.html" class="nav-action-btn" title="Search Catalog">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+        <a href="products.html" class="nav-action-btn" title="Saved Wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge-count wishlist-count-badge" style="display: none;">0</span>
+        </a>
+        <a href="cart.html" class="nav-action-btn" title="View Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge-count cart-count-badge" style="display: none;">0</span>
+        </a>
+        <a href="login.html" id="user-auth-btn" class="user-profile-btn" title="Sign In">
+          <i class="fa-regular fa-user"></i>
+          <span>Account</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <header class="page-header">
+      <div class="container">
+        <span class="section-subtitle">Architectural Catalog</span>
+        <h1 class="section-title">The Complete Collection</h1>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span>Collections</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Catalog Main Area -->
+    <section class="catalog-wrapper">
+      <div class="container catalog-layout">
+        <!-- Filter Sidebar -->
+        <aside class="filter-sidebar">
+          <div class="filter-header">
+            <h3><i class="fa-solid fa-sliders"></i> Filters</h3>
+            <button type="button" id="reset-filters-btn" class="reset-filter-btn">Reset All</button>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="filter-group">
+            <h4 class="filter-title">Category</h4>
+            <div class="category-list">
+              <button type="button" class="filter-item-btn active" data-filter-category="all">
+                <span>All Categories</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-category="sofa">
+                <span>Sofas & Sectionals</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-category="chair">
+                <span>Accent Chairs</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-category="table">
+                <span>Dining & Coffee Tables</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-category="bed">
+                <span>Beds & Suites</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-category="storage">
+                <span>Credenzas & Nightstands</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-category="lighting">
+                <span>Lighting & Lamps</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Room Filter -->
+          <div class="filter-group">
+            <h4 class="filter-title">By Room</h4>
+            <div class="room-list">
+              <button type="button" class="filter-item-btn active" data-filter-room="all">
+                <span>All Rooms</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-room="Living Room">
+                <span>Living Room</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-room="Bedroom">
+                <span>Bedroom</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-room="Dining Room">
+                <span>Dining Room</span>
+              </button>
+              <button type="button" class="filter-item-btn" data-filter-room="Home Office">
+                <span>Home Office</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Price Filter -->
+          <div class="filter-group">
+            <h4 class="filter-title">Price Range</h4>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--color-text-muted);">
+              <span>$0</span>
+              <span id="price-max-label" style="font-weight: 700; color: var(--color-primary);">$2500</span>
+            </div>
+            <input 
+              type="range" 
+              id="price-range-slider" 
+              class="range-slider" 
+              min="100" 
+              max="2500" 
+              step="50" 
+              value="2500"
+            >
+          </div>
+        </aside>
+
+        <!-- Catalog Product Grid & Toolbar -->
+        <div class="catalog-content">
+          <!-- Toolbar -->
+          <div class="catalog-toolbar">
+            <div class="toolbar-search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="catalog-search-input" placeholder="Search by name, wood, fabric...">
+            </div>
+
+            <div class="toolbar-sort">
+              <span class="products-counter" id="catalog-results-count">Loading products...</span>
+              <label for="sort-select">Sort:</label>
+              <select id="sort-select" class="sort-select">
+                <option value="featured">Featured Curations</option>
+                <option value="price_asc">Price: Low to High</option>
+                <option value="price_desc">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+                <option value="name_asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="catalog-products-grid" id="catalog-products-grid">
+            <!-- Populated dynamically by products.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="logo-icon"><i class="fa-solid fa-couch"></i></div>
+            <span>Furni<span class="accent">Craft</span></span>
+          </a>
+          <p class="footer-desc">
+            Redefining modern residential spaces through sustainable forestry, ergonomic craftsmanship, and Scandinavian aesthetics.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="products.html">All Furniture</a></li>
+            <li><a href="products.html?category=sofa">Sofas & Sectionals</a></li>
+            <li><a href="products.html?category=chair">Accent Chairs</a></li>
+            <li><a href="products.html?category=table">Dining Tables</a></li>
+            <li><a href="products.html?category=bed">Bedroom Suites</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="about.html">Our Philosophy</a></li>
+            <li><a href="about.html#sustainability">Sustainability</a></li>
+            <li><a href="contact.html">Design Concierge</a></li>
+            <li><a href="contact.html#locations">Showroom Locations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Concierge</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>450 Design Avenue, Suite 800, New York, NY 10012</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+1 (800) 849-3920</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FurniCraft Studio Inc. All rights reserved.</p>
+        <div class="payment-badges">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-amex"></i>
+          <i class="fa-brands fa-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

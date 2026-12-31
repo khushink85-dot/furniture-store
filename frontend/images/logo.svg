@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
+  <defs>
+    <linearGradient id="furniGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18191B"/>
+      <stop offset="100%" stop-color="#3A3D42"/>
+    </linearGradient>
+  </defs>
+  <!-- Icon Couch Mark -->
+  <rect x="5" y="7" width="36" height="36" rx="8" fill="url(#furniGrad)"/>
+  <path d="M14 26 C14 21 17 19 23 19 C29 19 32 21 32 26 L32 32 L14 32 Z" fill="#C5A880"/>
+  <rect x="12" y="30" width="22" height="4" rx="2" fill="#FAF9F6"/>
+  <rect x="15" y="34" width="2" height="4" fill="#C5A880"/>
+  <rect x="29" y="34" width="2" height="4" fill="#C5A880"/>
+  
+  <!-- Text Brand -->
+  <text x="52" y="32" font-family="'Playfair Display', Georgia, serif" font-size="22" font-weight="700" fill="#18191B">
+    Furni<tspan fill="#A98A60">Craft</tspan>
+  </text>
+</svg>

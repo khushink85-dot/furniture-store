@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | FurniCraft Client Portal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon"><i class="fa-solid fa-couch"></i></div>
+        <span>Furni<span class="accent">Craft</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Collections</a>
+        <a href="about.html">Our Craft</a>
+        <a href="contact.html">Concierge</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-action-btn" title="View Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge-count cart-count-badge" style="display: none;">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="auth-section">
+      <div class="auth-card">
+        <div class="auth-header">
+          <div class="logo-icon" style="margin: 0 auto 1rem;"><i class="fa-solid fa-couch"></i></div>
+          <h2>Client Sign In</h2>
+          <p>Access your curated wishlists, saved spaces, and active orders.</p>
+        </div>
+
+        <!-- Quick Demo Login Helper -->
+        <div class="auth-demo-banner">
+          <div>
+            <strong>Quick Demo Access:</strong>
+            <p style="margin: 0; font-size: 0.75rem;">Instant test with demo credentials</p>
+          </div>
+          <button type="button" onclick="fillDemoLogin('customer')">Fill Demo</button>
+        </div>
+
+        <form id="login-form" class="auth-form">
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" class="form-control" placeholder="name@domain.com" required>
+          </div>
+
+          <div class="form-group" style="position: relative;">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" class="form-control" placeholder="••••••••" required>
+            <button type="button" class="password-toggle-btn" data-target="login-password" style="position: absolute; right: 12px; top: 34px; color: var(--color-text-light);">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.8125rem;">
+            <label style="display: flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+              <input type="checkbox" checked style="accent-color: var(--color-primary);"> Remember me
+            </label>
+            <a href="#" style="color: var(--color-accent-dark);" onclick="showToast('Password reset link sent to registered email', 'info'); return false;">Forgot Password?</a>
+          </div>
+
+          <button type="submit" id="login-submit-btn" class="btn btn-primary btn-full btn-lg">
+            Sign In to Atelier
+          </button>
+        </form>
+
+        <div class="auth-footer">
+          Don't have a FurniCraft account yet? 
+          <a href="register.html">Create one here</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding-top: 0;">
+        <p>&copy; 2026 FurniCraft Studio Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
